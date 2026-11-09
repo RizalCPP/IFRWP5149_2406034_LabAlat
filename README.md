@@ -33,3 +33,9 @@ Identitas      : 2406034 Rizal Septiazi
 Kakas          : Draw.io
 Status Latihan : ACTIVITY DIAGRAM: DARI SKENARIO KE ALUR AKTIVITAS
 Kelas          : Teknik Informatika A
+
+Pertemuan 7
+Identitas      : 2406034 Rizal Septiazi
+Kakas          : Draw.io
+Status Latihan : ASSESMENT
+Kelas          : Teknik Informatika A
