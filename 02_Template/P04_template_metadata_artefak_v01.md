@@ -1,4 +1,4 @@
-ID artefak        : LAB-P03-UC
+ID artefak        : LAB-P04-UC
 Judul             : USE CASE DIAGRAM LANJUTAN : GENERALIZATION DAN COLLABORATIOn
 Pertemuan         : 04
 Sumber skenario   : LAB-R01;LAB-R02
