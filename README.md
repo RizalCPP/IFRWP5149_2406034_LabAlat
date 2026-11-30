@@ -39,3 +39,10 @@ Identitas      : 2406034 Rizal Septiazi
 Kakas          : Draw.io
 Status Latihan : ASSESMENT
 Kelas          : Teknik Informatika A
+
+Pertemuan 8
+Identitas      : 2406034 Rizal Septiazi
+Kakas          : Draw.io
+Status Latihan : SEQUENCE DIAGRAM: INTERAKSI OBJEK BERDASARKAN 
+SKENARIO DAN KANDIDAT CLASS 
+Kelas          : Teknik Informatika A
