@@ -1,6 +1,6 @@
 <mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
   <diagram name="Halaman-1" id="7kFazlme11gkaPvzSlA_">
-    <mxGraphModel dx="1656" dy="1750" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1722" dy="1629" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -328,6 +328,40 @@
         </mxCell>
         <mxCell id="JeSAp5H8immfs8bFHbS--73" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="0..*" vertex="1">
           <mxGeometry height="30" width="60" x="580" y="174" as="geometry" />
+        </mxCell>
+        <mxCell id="8fAHgiXZaH_lc1qaE3Of-1" edge="1" parent="1" source="JeSAp5H8immfs8bFHbS--48" style="endArrow=none;html=1;rounded=0;exitX=0.944;exitY=-0.012;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="L63hm63tnEjvs5o5ZdFj-28" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="130" y="460" />
+              <mxPoint x="380" y="450" />
+            </Array>
+            <mxPoint x="90" y="540" as="sourcePoint" />
+            <mxPoint x="140" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8fAHgiXZaH_lc1qaE3Of-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="30" width="60" x="-140" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="8fAHgiXZaH_lc1qaE3Of-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="0..*" vertex="1">
+          <mxGeometry height="30" width="60" x="570" y="371" as="geometry" />
+        </mxCell>
+        <mxCell id="8fAHgiXZaH_lc1qaE3Of-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="mencatat pengembalian" vertex="1">
+          <mxGeometry height="30" width="140" x="190" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="8fAHgiXZaH_lc1qaE3Of-5" edge="1" parent="1" source="JeSAp5H8immfs8bFHbS--55" style="endArrow=none;html=1;rounded=0;exitX=0.132;exitY=-0.033;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="L63hm63tnEjvs5o5ZdFj-17" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1180" y="500" as="sourcePoint" />
+            <mxPoint x="1230" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8fAHgiXZaH_lc1qaE3Of-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="30" width="60" x="1380" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="8fAHgiXZaH_lc1qaE3Of-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="0..*" vertex="1">
+          <mxGeometry height="30" width="60" x="1010" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="8fAHgiXZaH_lc1qaE3Of-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;rotation=45;" value="melihat laporan" vertex="1">
+          <mxGeometry height="30" width="170" x="1120" y="350" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
