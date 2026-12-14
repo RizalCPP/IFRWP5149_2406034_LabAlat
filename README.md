@@ -54,3 +54,10 @@ Status Latihan : CLASS DIAGRAM DESAIN: DARI KEBUTUHAN DAN SKENARIO KE
 MODEL DESAIN SEQUENCE DIAGRAM: INTERAKSI OBJEK BERDASARKAN 
 SKENARIO DAN KANDIDAT CLASS 
 Kelas          : Teknik Informatika A
+
+Pertemuan 10
+Identitas      : 2406034 Rizal Septiazi
+Kakas          : Draw.io
+Status Latihan : COMPONENT DIAGRAM: DARI CLASS DAN PACKAGE KE 
+KOMPONEN PERANGKAT LUNAK 
+Kelas          : Teknik Informatika A
