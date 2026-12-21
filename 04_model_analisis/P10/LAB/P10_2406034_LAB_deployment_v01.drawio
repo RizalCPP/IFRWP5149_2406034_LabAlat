@@ -1,0 +1,91 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram name="Halaman-1" id="A2DdY3R_aSgF_NuDoqwg">
+    <mxGraphModel dx="1496" dy="392" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="LGe8b7-3FUt69o8FhrCm-2" parent="1" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;fontStyle=0;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;" value="Server Aplikasi" vertex="1">
+          <mxGeometry height="530" width="260" x="130" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="LGe8b7-3FUt69o8FhrCm-3" parent="LGe8b7-3FUt69o8FhrCm-2" style="verticalAlign=top;align=center;shape=cube;size=0;direction=south;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;dashed=1;" value="&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt;&lt;div&gt;Lingkungan Eksekusi Aplikasi&lt;/div&gt;" vertex="1">
+          <mxGeometry height="460" relative="1" width="230" as="geometry">
+            <mxPoint x="10" y="60" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LGe8b7-3FUt69o8FhrCm-18" edge="1" parent="LGe8b7-3FUt69o8FhrCm-2" source="LGe8b7-3FUt69o8FhrCm-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=open;endFill=0;" target="LGe8b7-3FUt69o8FhrCm-15" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LGe8b7-3FUt69o8FhrCm-14" parent="LGe8b7-3FUt69o8FhrCm-2" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#fff2cc;shape=note;size=14;strokeColor=#d6b656;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;div&gt;Layanan Peminjaman&lt;/div&gt;" vertex="1">
+          <mxGeometry height="84.02439024390242" width="200" x="30" y="109.99980280228334" as="geometry" />
+        </mxCell>
+        <mxCell id="LGe8b7-3FUt69o8FhrCm-15" parent="LGe8b7-3FUt69o8FhrCm-2" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;div&gt;Pengelola Peminjaman&lt;/div&gt;" vertex="1">
+          <mxGeometry height="71.09756097560975" width="200" x="30" y="229.45278152568756" as="geometry" />
+        </mxCell>
+        <mxCell id="LGe8b7-3FUt69o8FhrCm-16" parent="LGe8b7-3FUt69o8FhrCm-15" style="shape=module;jettyWidth=8;jettyHeight=4;" value="" vertex="1">
+          <mxGeometry height="20" relative="1" width="20" x="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LGe8b7-3FUt69o8FhrCm-19" parent="LGe8b7-3FUt69o8FhrCm-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="38.78048780487805" width="60" x="140" y="194.02504411001559" as="geometry" />
+        </mxCell>
+        <mxCell id="LGe8b7-3FUt69o8FhrCm-22" edge="1" parent="LGe8b7-3FUt69o8FhrCm-2" source="LGe8b7-3FUt69o8FhrCm-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=open;endFill=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="129.99999999999977" y="428.5056875973014" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LGe8b7-3FUt69o8FhrCm-20" parent="LGe8b7-3FUt69o8FhrCm-2" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#fff2cc;shape=note;size=14;strokeColor=#d6b656;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;div&gt;Layanan Peralatan&lt;/div&gt;" vertex="1">
+          <mxGeometry height="84.02439024390242" width="200" x="30" y="306.0029216398546" as="geometry" />
+        </mxCell>
+        <mxCell id="LGe8b7-3FUt69o8FhrCm-23" parent="LGe8b7-3FUt69o8FhrCm-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="38.78048780487805" width="60" x="150" y="390.0250441100156" as="geometry" />
+        </mxCell>
+        <mxCell id="LGe8b7-3FUt69o8FhrCm-34" parent="LGe8b7-3FUt69o8FhrCm-2" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;div&gt;Pengelola Peralatan&lt;/div&gt;" vertex="1">
+          <mxGeometry height="71.09756097560975" width="200" x="30" y="420.00278152568757" as="geometry" />
+        </mxCell>
+        <mxCell id="LGe8b7-3FUt69o8FhrCm-35" parent="LGe8b7-3FUt69o8FhrCm-34" style="shape=module;jettyWidth=8;jettyHeight=4;" value="" vertex="1">
+          <mxGeometry height="20" relative="1" width="20" x="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LGe8b7-3FUt69o8FhrCm-4" parent="1" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;fontStyle=0;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&amp;lt;&amp;lt;device&amp;gt;&amp;gt;&lt;div&gt;Perangkat Pengguna&lt;/div&gt;" vertex="1">
+          <mxGeometry height="320" width="210" x="-170" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="LGe8b7-3FUt69o8FhrCm-6" parent="1" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;fontStyle=0;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;" value="Server Basis Data" vertex="1">
+          <mxGeometry height="320" width="210" x="460" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="LGe8b7-3FUt69o8FhrCm-13" edge="1" parent="1" source="LGe8b7-3FUt69o8FhrCm-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=open;endFill=0;" target="LGe8b7-3FUt69o8FhrCm-9" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-70" y="370" />
+              <mxPoint x="-70" y="370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LGe8b7-3FUt69o8FhrCm-8" parent="1" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#fff2cc;shape=note;size=14;strokeColor=#d6b656;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;div&gt;Antarmuka Peminjaman&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="180" x="-160" y="277.5" as="geometry" />
+        </mxCell>
+        <mxCell id="LGe8b7-3FUt69o8FhrCm-9" parent="1" style="html=1;dropTarget=0;whiteSpace=wrap;" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;div&gt;Antarmuka Peminjaman&lt;/div&gt;" vertex="1">
+          <mxGeometry height="55" width="180" x="-160" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="LGe8b7-3FUt69o8FhrCm-10" parent="LGe8b7-3FUt69o8FhrCm-9" style="shape=module;jettyWidth=8;jettyHeight=4;" value="" vertex="1">
+          <mxGeometry height="20" relative="1" width="20" x="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LGe8b7-3FUt69o8FhrCm-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Artifact antarmuka ditempatkan pada perangkat pemakai. Penempatan ini keputusan desain contoh; dokumen tidak menetapkan perangkatnya&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="10" width="170" x="-155" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="LGe8b7-3FUt69o8FhrCm-49" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="38.78048780487805" width="60" x="-50" y="341.2150441100156" as="geometry" />
+        </mxCell>
+        <mxCell id="LGe8b7-3FUt69o8FhrCm-50" parent="1" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#f8cecc;shape=note;size=14;strokeColor=#b85450;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;div&gt;Basis Data LabAlat&lt;/div&gt;&lt;div&gt;(contoh keputusan desain)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="170" x="480" y="277.5" as="geometry" />
+        </mxCell>
+        <mxCell id="LGe8b7-3FUt69o8FhrCm-51" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Node dan artifact basis data adalah contoh keputusan desain. Dokumen tidak menetapkan penyimpanan persiten, sehingga artifact ini tidak memanifestasikan komponen Pertemuan 9 dan node ini tidak wajib digambar&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="190" x="466" y="430" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

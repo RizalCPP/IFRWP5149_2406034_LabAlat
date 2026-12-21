@@ -61,3 +61,10 @@ Kakas          : Draw.io
 Status Latihan : COMPONENT DIAGRAM: DARI CLASS DAN PACKAGE KE 
 KOMPONEN PERANGKAT LUNAK 
 Kelas          : Teknik Informatika A
+
+Pertemuan 11
+Identitas      : 2406034 Rizal Septiazi
+Kakas          : Draw.io
+Status Latihan : DEPLOYMENT DIAGRAM: DARI KOMPONEN KE LINGKUNGAN 
+IMPLEMENTASI 
+Kelas          : Teknik Informatika A
